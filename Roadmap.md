@@ -7,7 +7,6 @@
 - Frame luminosity
 - Lens flare
 - GUI fonts
-- Map parts collisions
 
 #3rd demo - gameplay
 
@@ -25,6 +24,7 @@
 - Explosions
 - Menu system(own xml-based?)
 - Joystick config
+- Map parts collisions
 
 #4th demo - graphics
 
