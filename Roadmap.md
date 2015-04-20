@@ -5,7 +5,6 @@
 - Plane shader
 - Plane shader params
 - Frame luminosity
-- Lens flare
 - GUI fonts
 
 #3rd demo - gameplay
