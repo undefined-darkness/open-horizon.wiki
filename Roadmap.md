@@ -4,7 +4,6 @@
 
 - Plane shader
 - Plane shader params
-- Frame luminance and HDR eye adaptation
 - GUI fonts
 
 #3rd demo - gameplay
