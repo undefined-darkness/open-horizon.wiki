@@ -4,7 +4,7 @@
 
 - Plane shader
 - Plane shader params
-- Frame luminosity
+- Frame luminance and HDR eye adaptation
 - GUI fonts
 
 #3rd demo - gameplay
@@ -52,7 +52,6 @@
 - Clouds corrections
 - Weather
 - Damaged planes
-- HDR eye adaptation
 
 #7th demo - gameplay
 
