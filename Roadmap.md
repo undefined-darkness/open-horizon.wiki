@@ -3,7 +3,6 @@
 #2nd demo - graphics
 
 - Plane shader
-- Plane shader params
 - GUI fonts
 
 #3rd demo - gameplay
