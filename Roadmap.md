@@ -2,15 +2,13 @@
 
 #2nd demo - graphics
 
-- Plane shader
-- GUI fonts
-
 #3rd demo - gameplay
 
 - Missiles mount
 - Missiles launch
 - Basic bots
 - Basic team dm
+- GUI fonts
 - GUI hud
 - GUI weapons
 - GUI radar
@@ -31,6 +29,7 @@
 - Height collision
 - Air effects
 - Engine effects
+- Plane shader
 - Plane trails
 - Plane shadows
 
