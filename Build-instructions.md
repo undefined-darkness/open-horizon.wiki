@@ -1,6 +1,6 @@
 #Getting sources:
 
-    git checkout --recursive https://github.com/undefined-darkness/open-horizon/
+    git clone --recursive https://github.com/undefined-darkness/open-horizon/
 
 #Sources update:
 
