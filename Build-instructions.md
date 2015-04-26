@@ -15,4 +15,4 @@
 
 on debian-based:
 
-    sudo apt-get update && sudo apt-get install git cmake freeglut3-dev xorg-dev build-essential
+    sudo apt-get update && sudo apt-get install freeglut3-dev xorg-dev build-essential cmake git
