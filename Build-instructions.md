@@ -12,3 +12,7 @@
 - freeglut3-dev
 - xorg-dev
 - build-essential
+
+on debian-based:
+
+    sudo apt-get update && apt-get install git cmake freeglut3-dev xorg-dev build-essential
