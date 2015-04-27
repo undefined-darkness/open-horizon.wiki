@@ -1,7 +1,5 @@
 ##PROJECT ROADMAP
 
-#2nd demo - graphics
-
 #3rd demo - gameplay
 
 - Missiles mount
