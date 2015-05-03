@@ -36,6 +36,7 @@
 - Location special objects
 - Ground units
 - Correct flight model
+- Cockpit avionics
 - Take off and landing
 - Advanced AI
 - Missions system (own?)
