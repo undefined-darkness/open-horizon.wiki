@@ -2,7 +2,6 @@
 
 #3rd demo - gameplay
 
-- Missiles mount
 - Missiles launch
 - Basic bots
 - Basic team dm
@@ -10,7 +9,6 @@
 - GUI hud
 - GUI weapons
 - GUI radar
-- First-person cockpit
 - Camera behavior
 - Machine gun
 - Missile effects
@@ -18,6 +16,8 @@
 - Menu system(own xml-based?)
 - Joystick config
 - Map parts collisions
+- Fix model transparency glitches
+- Fix model parts draw order
 
 #4th demo - graphics
 
