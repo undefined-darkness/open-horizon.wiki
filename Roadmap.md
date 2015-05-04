@@ -16,8 +16,6 @@
 - Menu system(own xml-based?)
 - Joystick config
 - Map parts collisions
-- Fix model transparency glitches
-- Fix model parts draw order
 
 #4th demo - graphics
 
@@ -30,6 +28,7 @@
 - Plane shader
 - Plane trails
 - Plane shadows
+- Fix model transparency glitches
 
 #5th demo - gameplay
 
