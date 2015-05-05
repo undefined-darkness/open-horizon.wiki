@@ -15,6 +15,7 @@
 - Explosions
 - Menu system(own xml-based?)
 - Joystick config
+- Collision mesh
 - Map parts collisions
 
 #4th demo - graphics
