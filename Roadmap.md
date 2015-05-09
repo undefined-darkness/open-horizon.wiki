@@ -2,7 +2,6 @@
 
 #3rd demo - gameplay
 
-- Missile effects
 - Basic team dm
 - Basic bots
 - GUI targets
@@ -20,6 +19,7 @@
 
 #4th demo - graphics
 
+- Missile effects
 - Ground smoke
 - Location trees
 - Location height map
