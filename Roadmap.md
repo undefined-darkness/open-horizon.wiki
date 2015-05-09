@@ -2,13 +2,8 @@
 
 #3rd demo - gameplay
 
-- Basic bots
 - Basic team dm
-- GUI fonts
-- GUI hud
-- GUI weapons
-- GUI radar
-- Camera behavior
+- Basic bots
 - Machine gun
 - Missile effects
 - Explosions
@@ -16,6 +11,11 @@
 - Joystick config
 - Collision mesh
 - Map parts collisions
+- GUI targets
+- GUI weapons
+- GUI hud
+- GUI radar
+- GUI fonts
 
 #4th demo - graphics
 
@@ -25,6 +25,7 @@
 - Height collision
 - Air effects
 - Engine effects
+- Camera behavior
 - Plane shader
 - Plane trails
 - Plane shadows
