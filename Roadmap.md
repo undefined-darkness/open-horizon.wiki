@@ -2,7 +2,6 @@
 
 #3rd demo - gameplay
 
-- Missiles launch
 - Basic bots
 - Basic team dm
 - GUI fonts
