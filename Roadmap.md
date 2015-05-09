@@ -2,16 +2,17 @@
 
 #3rd demo - gameplay
 
+- Missile effects
 - Basic team dm
 - Basic bots
-- Machine gun
-- Missile effects
+- GUI targets
+- Homing rockets
 - Explosions
-- Menu system(own xml-based?)
-- Joystick config
 - Collision mesh
 - Map parts collisions
-- GUI targets
+- Machine gun
+- Menu system(own xml-based?)
+- Joystick config
 - GUI weapons
 - GUI hud
 - GUI radar
