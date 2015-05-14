@@ -4,7 +4,6 @@
 
 - Basic team dm
 - Basic bots
-- GUI targets
 - Homing rockets
 - Explosions
 - Collision mesh
@@ -12,10 +11,6 @@
 - Machine gun
 - Menu system(own xml-based?)
 - Joystick config
-- GUI weapons
-- GUI hud
-- GUI radar
-- GUI fonts
 
 #4th demo - graphics
 
@@ -31,6 +26,9 @@
 - Plane trails
 - Plane shadows
 - Fix model transparency glitches
+- GUI weapons
+- GUI radar
+- GUI fonts
 
 #5th demo - gameplay
 
