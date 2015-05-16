@@ -6,6 +6,7 @@
 - Explosions
 - Menu system(own xml-based?)
 - Joystick config
+- Plane mesh optimisation
 - Collision mesh
 - Map parts collisions
 - Machine gun
