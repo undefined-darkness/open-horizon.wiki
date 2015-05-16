@@ -2,9 +2,7 @@
 
 #3rd demo - gameplay
 
-- Basic team dm
 - Basic bots
-- Homing rockets
 - Explosions
 - Collision mesh
 - Map parts collisions
