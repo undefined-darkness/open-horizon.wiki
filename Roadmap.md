@@ -6,7 +6,6 @@
 - Explosions
 - Menu system(own xml-based?)
 - Joystick config
-
 - Collision mesh
 - Map parts collisions
 - Machine gun
