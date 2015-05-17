@@ -3,16 +3,13 @@
 #3rd demo - gameplay
 
 - Basic bots
-- Explosions
-- Menu system(own xml-based?)
 - Joystick config
 - Plane mesh optimisation
-- Collision mesh
-- Map parts collisions
-- Machine gun
+- Menu system
 
 #4th demo - graphics
 
+- Explosions
 - Missile effects
 - Ground smoke
 - Location trees
@@ -31,6 +28,9 @@
 
 #5th demo - gameplay
 
+- Collision mesh
+- Map parts collisions
+- Machine gun
 - Location special objects
 - Ground units
 - Correct flight model
