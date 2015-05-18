@@ -2,10 +2,10 @@
 
 #3rd demo - gameplay
 
+- Menu system
 - Basic bots
 - Joystick config
-- Plane mesh optimisation
-- Menu system
+- Plane render optimisation
 
 #4th demo - graphics
 
@@ -25,6 +25,7 @@
 - GUI weapons
 - GUI radar
 - GUI fonts
+- Hangar
 
 #5th demo - gameplay
 
@@ -63,7 +64,6 @@
 - Animations fix(fa44, yf-23)
 - Animations timing fix
 - Engine animations fix
-- Hangar
 - CRI provider
 - Music
 - Engine sounds
