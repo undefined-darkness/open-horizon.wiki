@@ -3,7 +3,6 @@
 #3rd demo - gameplay
 
 - Menu system
-- Basic bots
 - Joystick config
 - Plane render optimisation
 
