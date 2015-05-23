@@ -2,7 +2,6 @@
 
 #3rd demo - gameplay
 
-- Menu system
 - Joystick config
 - Plane render optimisation
 
