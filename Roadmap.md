@@ -1,9 +1,5 @@
 ##PROJECT ROADMAP
 
-#3rd demo - gameplay
-
-- Plane render optimisation
-
 #4th demo - graphics
 
 - Explosions
