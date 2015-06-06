@@ -4,19 +4,17 @@
 
 - Explosions
 - Missile effects
+- Machine gun effect
 - Ground smoke
 - Location trees
-- Location height map
 - Height collision
+- Plane lods
 - Air effects
 - Engine effects
-- Camera behavior
-- Plane shader
 - Plane trails
-- Plane shadows
-- Fix model transparency glitches
 - GUI weapons
 - GUI radar
+- GUI map
 - GUI fonts
 - Hangar
 
@@ -25,21 +23,28 @@
 - Collision mesh
 - Map parts collisions
 - Machine gun
-- Location special objects
-- Ground units
+- Special weapons
 - Correct flight model
 - Cockpit avionics
 - Take off and landing
 - Advanced AI
 - Missions system (own?)
+- Location special objects
+- Ground units
+- NPC planes
 - Plane-plane collisions
 
 #6th demo - graphics
 
+- Camera behavior
+- Plane shader
+- Plane trails
+- Plane shadows
 - Sky corrections
 - Clouds corrections
 - Weather
 - Damaged planes
+- Engine animations 
 
 #7th demo - gameplay
 
@@ -56,14 +61,12 @@
 
 - Animations fix(fa44, yf-23)
 - Animations timing fix
-- Engine animations fix
 - CRI provider
 - Music
 - Engine sounds
 - Weapon sounds
 - Other sounds
 - Helicopters
-- NPC planes
 - Characters
 - Character animations
 - PS3 resources research(AC7-8)
