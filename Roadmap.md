@@ -13,9 +13,7 @@
 - Engine effects
 - Plane trails
 - GUI weapons
-- GUI radar
 - GUI map
-- GUI fonts
 - Hangar
 
 #5th demo - gameplay
