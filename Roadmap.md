@@ -7,7 +7,6 @@
 - Machine gun effect
 - Ground smoke
 - Location trees
-- Height collision
 - Plane lods
 - Air effects
 - Engine effects
