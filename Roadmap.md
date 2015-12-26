@@ -12,7 +12,7 @@
 - Engine effects
 - Plane trails
 - GUI weapons
-- GUI map
+- GUI hud
 - Hangar
 
 #5th demo - gameplay
@@ -41,7 +41,8 @@
 - Clouds corrections
 - Weather
 - Damaged planes
-- Engine animations 
+- Engine animations
+- GUI map
 
 #7th demo - gameplay
 
