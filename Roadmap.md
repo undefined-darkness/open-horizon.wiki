@@ -13,7 +13,7 @@
 - Plane trails
 - GUI weapons
 - GUI hud
-- Hangar
+- Aircraft viewer
 
 #5th demo - gameplay
 
