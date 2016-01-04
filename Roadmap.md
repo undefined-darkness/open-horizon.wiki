@@ -5,15 +5,12 @@
 - Explosions
 - Missile effects
 - Machine gun effect
-- Ground smoke
 - Location trees
 - Plane lods
-- Air effects
 - Engine effects
 - Plane trails
 - GUI weapons
 - GUI hud
-- Aircraft viewer
 
 #5th demo - gameplay
 
@@ -43,6 +40,9 @@
 - Damaged planes
 - Engine animations
 - GUI map
+- Aircraft viewer
+- Air effects
+- Ground smoke
 
 #7th demo - gameplay
 
