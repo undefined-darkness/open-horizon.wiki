@@ -5,7 +5,6 @@
 - Explosions
 - Machine gun effect
 - Location trees
-- Plane lods
 - Engine effects
 - Plane trails
 - GUI weapons
@@ -30,6 +29,7 @@
 #6th demo - graphics
 
 - Camera behavior
+- Plane lods
 - Plane shader
 - Plane trails
 - Plane shadows
