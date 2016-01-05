@@ -3,7 +3,6 @@
 #4th demo - graphics
 
 - Explosions
-- Missile effects
 - Machine gun effect
 - Location trees
 - Plane lods
