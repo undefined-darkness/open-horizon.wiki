@@ -1,8 +1,8 @@
 ##PROJECT ROADMAP
 
-_Note: Completed tasks are removed._
-
 #4th demo - graphics
+
+_Note: Completed tasks are removed._
 
 - Explosions
 - Machine gun effect
