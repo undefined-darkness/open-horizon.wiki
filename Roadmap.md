@@ -4,46 +4,57 @@
 
 - Explosions
 - Machine gun effect
-- Location trees
 - Engine effects
 - Plane trails
-- GUI weapons
-- GUI hud
+- Correct sky sphere
 
 #5th demo - gameplay
 
-- Collision mesh
-- Map parts collisions
 - Machine gun
 - Special weapons
-- Correct flight model
+- GUI weapons
+- Collision mesh
+- Map parts collisions
+- Plane-plane collisions
 - Cockpit avionics
-- Take off and landing
-- Advanced AI
+
+#6th demo - graphics
+
+- Plane lods
+- Plane shader
+- Plane shadows
+- Weather
+- Engine animations
+- GUI map
+- GUI hud
+
+#7th demo - gameplay
+
 - Missions system (own?)
 - Location special objects
 - Ground units
 - NPC planes
-- Plane-plane collisions
 
-#6th demo - graphics
+#8th demo - graphics
 
-- Camera behavior
-- Plane lods
-- Plane shader
-- Plane trails
-- Plane shadows
-- Sky corrections
 - Clouds corrections
-- Weather
-- Damaged planes
-- Engine animations
-- GUI map
 - Aircraft viewer
 - Air effects
+- Damaged planes
 - Ground smoke
+- Characters
+- Character animations
 
-#7th demo - gameplay
+#9th demo - gameplay
+
+- Camera behavior
+- Correct flight model
+- Advanced AI
+- Take off and landing
+- Bombers
+- Helicopters
+
+#10th demo - gameplay
 
 - Multiplayer
 
@@ -63,9 +74,7 @@
 - Engine sounds
 - Weapon sounds
 - Other sounds
-- Helicopters
-- Characters
-- Character animations
 - PS3 resources research(AC7-8)
 - AC6 resources research
+- AC4 resources research
 - AC5 resources research
