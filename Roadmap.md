@@ -1,5 +1,7 @@
 ##PROJECT ROADMAP
 
+_Note: Completed tasks are removed._
+
 #4th demo - graphics
 
 - Explosions
