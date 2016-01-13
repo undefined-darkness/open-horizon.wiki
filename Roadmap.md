@@ -9,6 +9,7 @@ _Note: Completed tasks are removed._
 - Engine effects
 - Plane trails
 - Correct sky sphere
+- Engine animations
 
 #5th demo - gameplay
 
@@ -26,7 +27,6 @@ _Note: Completed tasks are removed._
 - Plane shader
 - Plane shadows
 - Weather
-- Engine animations
 - GUI map
 - GUI hud
 
@@ -76,7 +76,7 @@ _Note: Completed tasks are removed._
 - Engine sounds
 - Weapon sounds
 - Other sounds
-- PS3 resources research(AC7-8)
+- PS3 resources research(ACAH, Infinity)
 - AC6 resources research
 - AC4 resources research
 - AC5 resources research
