@@ -9,7 +9,6 @@ _Note: Completed tasks are removed._
 - Engine effects
 - Plane trails
 - Correct sky sphere
-- Engine animations
 
 #5th demo - gameplay
 
@@ -26,6 +25,7 @@ _Note: Completed tasks are removed._
 - Plane lods
 - Plane shader
 - Plane shadows
+- Engine animations
 - Weather
 - GUI map
 - GUI hud
