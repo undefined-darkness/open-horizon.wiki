@@ -4,9 +4,8 @@
 
 _Note: Completed tasks are removed._
 
-- Explosions
+- Plane fire trail
 - Machine gun effect
-- Engine effects
 - Plane trails
 - Correct sky sphere
 
@@ -26,6 +25,7 @@ _Note: Completed tasks are removed._
 - Plane shader
 - Plane shadows
 - Engine animations
+- Engine effects
 - Weather
 - GUI map
 - GUI hud
