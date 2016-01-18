@@ -5,7 +5,6 @@
 _Note: Completed tasks are removed._
 
 - Machine gun effect
-- Plane trails
 - Correct sky sphere
 
 #5th demo - gameplay
