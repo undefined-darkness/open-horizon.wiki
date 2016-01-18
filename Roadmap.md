@@ -4,7 +4,6 @@
 
 _Note: Completed tasks are removed._
 
-- Plane fire trail
 - Machine gun effect
 - Plane trails
 - Correct sky sphere
