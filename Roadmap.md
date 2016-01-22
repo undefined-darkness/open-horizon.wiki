@@ -4,7 +4,6 @@
 
 _Note: Completed tasks are removed._
 
-- Machine gun effect
 - Correct sky sphere
 
 #5th demo - gameplay
