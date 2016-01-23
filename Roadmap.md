@@ -24,6 +24,7 @@ _Note: Completed tasks are removed._
 - GUI hud
 - Correct sky sphere
 - Postprocess corrections
+- DX11
 
 #7th demo - gameplay
 
