@@ -1,7 +1,5 @@
 ##PROJECT ROADMAP
 
-#4th demo - graphics
-
 _Note: Completed tasks are removed._
 
 #5th demo - gameplay
