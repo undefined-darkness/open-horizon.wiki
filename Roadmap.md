@@ -4,16 +4,14 @@
 
 _Note: Completed tasks are removed._
 
-- Correct sky sphere
-
 #5th demo - gameplay
 
-- Machine gun
 - Special weapons
 - GUI weapons
 - Collision mesh
 - Map parts collisions
 - Plane-plane collisions
+- Machine gun
 - Cockpit avionics
 
 #6th demo - graphics
@@ -26,6 +24,8 @@ _Note: Completed tasks are removed._
 - Weather
 - GUI map
 - GUI hud
+- Correct sky sphere
+- Postprocess corrections
 
 #7th demo - gameplay
 
