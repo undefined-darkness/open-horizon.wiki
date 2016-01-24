@@ -6,6 +6,7 @@ _Note: Completed tasks are removed._
 
 - Special weapons
 - GUI weapons
+- Flares
 - Collision mesh
 - Map parts collisions
 - Plane-plane collisions
@@ -24,7 +25,6 @@ _Note: Completed tasks are removed._
 - GUI hud
 - Correct sky sphere
 - Postprocess corrections
-- DX11
 
 #7th demo - gameplay
 
@@ -52,10 +52,6 @@ _Note: Completed tasks are removed._
 - Bombers
 - Helicopters
 
-#10th demo - gameplay
-
-- Multiplayer
-
 #Final part
 
 - Graphics tune to look alike/better
@@ -65,6 +61,7 @@ _Note: Completed tasks are removed._
 
 #Unscheduled(anytime)
 
+- Multiplayer
 - Animations fix(fa44, yf-23)
 - Animations timing fix
 - CRI provider
@@ -76,3 +73,4 @@ _Note: Completed tasks are removed._
 - AC6 resources research
 - AC4 resources research
 - AC5 resources research
+- DX11
