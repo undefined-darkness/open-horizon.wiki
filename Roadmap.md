@@ -62,7 +62,6 @@ _Note: Completed tasks are removed._
 #Unscheduled(anytime)
 
 - Multiplayer
-- Animations fix(fa44, yf-23)
 - Animations timing fix
 - CRI provider
 - Music
