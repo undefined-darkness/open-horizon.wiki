@@ -4,6 +4,7 @@ _Note: Completed tasks are removed._
 
 #5th demo - gameplay
 
+- Free-flight multiplayer
 - Special weapons
 - GUI weapons
 - Flares
