@@ -4,10 +4,10 @@ _Note: Completed tasks are removed._
 
 #5th demo - gameplay
 
+- Custom aircraft configs
 - Free-flight multiplayer
 - Special weapons
 - GUI weapons
-- Flares
 - Collision mesh
 - Map parts collisions
 - Plane-plane collisions
@@ -26,6 +26,7 @@ _Note: Completed tasks are removed._
 - GUI hud
 - Correct sky sphere
 - Postprocess corrections
+- Flares
 
 #7th demo - gameplay
 
