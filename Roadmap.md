@@ -7,9 +7,7 @@ _Note: Completed tasks are removed._
 - Custom aircraft configs
 - Free-flight multiplayer
 - Special weapons
-- GUI weapons
-- Map parts collisions
-- Plane-plane collisions
+- weapons GUI
 - Machine gun
 
 #6th demo - graphics
