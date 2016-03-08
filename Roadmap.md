@@ -8,11 +8,9 @@ _Note: Completed tasks are removed._
 - Free-flight multiplayer
 - Special weapons
 - GUI weapons
-- Collision mesh
 - Map parts collisions
 - Plane-plane collisions
 - Machine gun
-- Cockpit avionics
 
 #6th demo - graphics
 
@@ -27,6 +25,7 @@ _Note: Completed tasks are removed._
 - Correct sky sphere
 - Postprocess corrections
 - Flares
+- Cockpit avionics
 
 #7th demo - gameplay
 
