@@ -37,6 +37,7 @@ _Note: Completed tasks are removed._
 - Clouds corrections
 - Aircraft viewer
 - Air effects
+- Decals
 - Damaged planes
 - Ground smoke
 - Characters
@@ -61,6 +62,7 @@ _Note: Completed tasks are removed._
 #Unscheduled(anytime)
 
 - Multiplayer
+- Installer
 - Animations timing fix
 - CRI provider
 - Music
