@@ -4,7 +4,6 @@ _Note: Completed tasks are removed._
 
 #5th demo - gameplay
 
-- DLC planes fix
 - Custom aircraft configs
 - Special weapons
 - weapons GUI
