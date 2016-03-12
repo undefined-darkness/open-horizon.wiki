@@ -5,6 +5,7 @@ _Note: Completed tasks are removed._
 #5th demo - gameplay
 
 - DLC planes fix
+- Plane lods
 - Custom aircraft configs
 - Special weapons
 - weapons GUI
@@ -13,7 +14,6 @@ _Note: Completed tasks are removed._
 
 #6th demo - graphics
 
-- Plane lods
 - Plane shader
 - Plane shadows
 - Engine animations
