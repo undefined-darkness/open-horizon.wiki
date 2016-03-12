@@ -4,11 +4,12 @@ _Note: Completed tasks are removed._
 
 #5th demo - gameplay
 
+- DLC planes fix
 - Custom aircraft configs
-- Free-flight multiplayer
 - Special weapons
 - weapons GUI
 - Machine gun
+- Free-flight multiplayer
 
 #6th demo - graphics
 
@@ -61,6 +62,7 @@ _Note: Completed tasks are removed._
 
 #Unscheduled(anytime)
 
+- Lazy dpl blocks reading
 - Multiplayer
 - Installer
 - Animations timing fix
