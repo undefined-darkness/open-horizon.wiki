@@ -5,7 +5,6 @@ _Note: Completed tasks are removed._
 #5th demo - gameplay
 
 - Special weapons
-- weapons GUI
 - Machine gun
 - Free-flight multiplayer
 
