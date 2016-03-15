@@ -7,6 +7,7 @@ _Note: Completed tasks are removed._
 - Special weapons
 - Machine gun
 - Free-flight multiplayer
+- DM/TDM multiplayer
 
 #6th demo - graphics
 
