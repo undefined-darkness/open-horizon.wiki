@@ -10,26 +10,26 @@ _Note: Completed tasks are removed._
 
 #6th demo - graphics
 
+- Correct sky sphere
 - Plane shader
 - Plane shadows
 - Correct material assignment
-- Plane lods
 - Engine animations
 - Engine effects
 - Weather
 - GUI map
 - GUI hud
-- Correct sky sphere
 - Postprocess corrections
 - Flares
-- Cockpit avionics
 
 #7th demo - gameplay
 
 - Missions system (own?)
 - Location special objects
 - Ground units
+- Bombs
 - NPC planes
+- Cockpit avionics
 
 #8th demo - graphics
 
@@ -38,6 +38,7 @@ _Note: Completed tasks are removed._
 - Air effects
 - Decals
 - Damaged planes
+- Plane lods
 - Ground smoke
 - Characters
 - Character animations
