@@ -63,7 +63,6 @@ _Note: Completed tasks are removed._
 #Unscheduled(anytime)
 
 - Lazy dpl blocks reading
-- Multiplayer
 - Installer
 - Animations timing fix
 - CRI provider
