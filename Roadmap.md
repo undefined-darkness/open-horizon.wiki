@@ -28,6 +28,7 @@ _Note: Completed tasks are removed._
 - Missions system (own?)
 - Location special objects
 - Ground units
+- ADMM, EML
 - Bombs
 - NPC planes
 - Cockpit avionics
