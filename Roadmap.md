@@ -4,7 +4,7 @@ _Note: Completed tasks are removed._
 
 #5th demo - gameplay
 
-- Special weapons
+- ECM
 - Machine gun
 - Free-flight multiplayer
 - DM/TDM multiplayer
