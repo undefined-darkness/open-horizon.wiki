@@ -7,7 +7,6 @@ _Note: Completed tasks are removed._
 - Bullet-plane collision
 - Free-flight multiplayer
 - DM/TDM multiplayer
-- Score
 
 #6th demo - graphics
 
