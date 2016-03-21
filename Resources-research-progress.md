@@ -2,4 +2,4 @@
 | ------------------ |:---:|:---:|:---:|:---:|:---:|:---:|
 | Base container     |CDP|PAC5|PAC6|QDF, DPL|DPL|DPL|
 | Compression        |none|Ulz2|   |none, xored deflate|||
-| Internal container |    |    |   |FHM|FHM|FHM|
+| Internal container |    |    |   |FHM|_FHM_|_FHM_|
