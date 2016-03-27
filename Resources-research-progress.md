@@ -4,3 +4,10 @@
 | Compression        |none|Ulz2|none|xored deflate|none, xored deflate|||
 | Internal container |POC |POC |POC |_FHM_|FHM|_FHM_|_FHM_|
 | Textures           |    |    |    |    |NTXR|    |    |
+
+# Notes
+AC6 uses different FHM
+
+Names are given by signature, extension, or made up, like, POC - Plain Old Container
+
+_Cursive_ means unconfirmed assumption
