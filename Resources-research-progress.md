@@ -3,7 +3,7 @@
 | Base container     |CDP|PAC5|PAC5|PAC6|QDF, DPL|DPL|DPL|
 | Compression        |none|Ulz2|none|xored deflate|none, xored deflate|||
 | Internal container |POC |POC |POC |_FHM_|FHM|_FHM_|_FHM_|
-| Textures           |    |    |    |    |NTXR|    |    |
+| Textures           |    |    |    |_NTXR_|NTXR|    |    |
 
 # Notes
 AC6 uses different FHM
