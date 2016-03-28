@@ -4,7 +4,6 @@ _Note: Completed tasks are removed._
 
 #5th demo - gameplay
 
-- Accurate missile physics
 - Free-flight multiplayer
 - DM/TDM multiplayer
 
