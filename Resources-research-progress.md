@@ -1,6 +1,6 @@
 |                    |AC4|AC5|ACZ|AC6|AH(PC)|AH(PS3)|Infinity|
 | ------------------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Base container     |CDP|PAC5|PAC5|PAC6|QDF, DPL|DPL|DPL|
+| Base container     |CDP|PAC5|PAC5|PAC6|QDF, DPL, CPK|DPL|DPL|
 | Compression        |none|Ulz2|none|xored deflate|none, xored deflate|||
 | Internal container |POC |POC |POC |FHM|FHM|_FHM_|_FHM_|
 | Textures           |    |    |    |_NTXR_|NTXR|    |    |
