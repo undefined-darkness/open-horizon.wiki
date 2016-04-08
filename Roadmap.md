@@ -64,7 +64,6 @@ _Note: Completed tasks are removed._
 - Lazy dpl blocks reading
 - Installer
 - Animations timing fix
-- CRI provider
 - Music
 - Engine sounds
 - Weapon sounds
