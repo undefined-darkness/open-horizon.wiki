@@ -9,17 +9,16 @@ _Note: Completed tasks are removed._
 
 #6th demo - graphics
 
+- Engine sounds
+- UI sounds
+- Weapon sounds
+- Music
+- GUI hud
 - Correct sky sphere
-- Plane shader
-- Plane shadows
+- Postprocess corrections
+- Engine effects
 - Correct material assignment
 - Engine animations
-- Engine effects
-- Weather
-- GUI map
-- GUI hud
-- Postprocess corrections
-- Flares
 
 #7th demo - gameplay
 
@@ -33,6 +32,10 @@ _Note: Completed tasks are removed._
 
 #8th demo - graphics
 
+- Plane shader
+- Plane shadows
+- Weather
+- GUI map
 - Clouds corrections
 - Aircraft viewer
 - Air effects
@@ -64,10 +67,6 @@ _Note: Completed tasks are removed._
 - Lazy dpl blocks reading
 - Installer
 - Animations timing fix
-- Music
-- Engine sounds
-- Weapon sounds
-- Other sounds
 - PS3 resources research(ACAH, Infinity)
 - AC6 resources research
 - AC4 resources research
