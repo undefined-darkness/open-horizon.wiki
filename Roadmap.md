@@ -2,10 +2,6 @@
 
 _Note: Completed tasks are removed._
 
-#5th demo - gameplay
-
-- DM/TDM multiplayer
-
 #6th demo - graphics
 
 - Engine sounds
