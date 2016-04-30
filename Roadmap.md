@@ -8,6 +8,7 @@ _Note: Completed tasks are removed._
 - UI sounds
 - Weapon sounds
 - Music
+- Configure controls menu
 - GUI hud
 - Correct sky sphere
 - Postprocess corrections
