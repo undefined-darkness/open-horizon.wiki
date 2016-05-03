@@ -25,7 +25,6 @@ _Note: Completed tasks are removed._
 - Bombs
 - NPC planes
 - Cockpit avionics
-- Replays
 
 #8th demo - graphics
 
@@ -42,6 +41,7 @@ _Note: Completed tasks are removed._
 - Ground smoke
 - Characters
 - Character animations
+- Replays
 
 #9th demo - gameplay
 
