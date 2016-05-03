@@ -25,6 +25,7 @@ _Note: Completed tasks are removed._
 - Bombs
 - NPC planes
 - Cockpit avionics
+- Replays
 
 #8th demo - graphics
 
