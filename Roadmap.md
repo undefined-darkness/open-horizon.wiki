@@ -6,7 +6,6 @@ _Note: Completed tasks are removed._
 
 - Engine sounds
 - UI sounds
-- Weapon sounds
 - Music
 - Configure controls menu
 - GUI hud
@@ -14,7 +13,6 @@ _Note: Completed tasks are removed._
 - Postprocess corrections
 - Engine effects
 - Correct material assignment
-- Engine animations
 
 #7th demo - gameplay
 
@@ -30,6 +28,7 @@ _Note: Completed tasks are removed._
 
 - Plane shader
 - Plane shadows
+- Engine animations
 - Weather
 - GUI map
 - Clouds corrections
