@@ -4,7 +4,6 @@ _Note: Completed tasks are removed._
 
 #6th demo - graphics
 
-- Engine sounds
 - UI sounds
 - Music
 - Configure controls menu
