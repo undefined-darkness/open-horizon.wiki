@@ -4,7 +4,6 @@ _Note: Completed tasks are removed._
 
 #6th demo - graphics
 
-- UI sounds
 - Music
 - Configure controls menu
 - GUI hud
