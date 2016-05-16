@@ -4,12 +4,11 @@ _Note: Completed tasks are removed._
 
 #6th demo - graphics
 
-- Music
-- Configure controls menu
 - GUI hud
 - Correct sky sphere
 - Postprocess corrections
 - Engine effects
+- Configure controls menu
 - Correct material assignment
 
 #7th demo - gameplay
