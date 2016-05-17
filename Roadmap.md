@@ -4,7 +4,6 @@ _Note: Completed tasks are removed._
 
 #6th demo - graphics
 
-- GUI hud
 - Correct sky sphere
 - Postprocess corrections
 - Engine effects
