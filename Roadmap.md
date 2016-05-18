@@ -13,13 +13,14 @@ _Note: Completed tasks are removed._
 
 #7th demo - gameplay
 
-- Missions system (own?)
+- Missions system
 - Location special objects
 - Ground units
 - ADMM, EML
 - Bombs
 - NPC planes
 - Cockpit avionics
+- Level editor
 
 #8th demo - graphics
 
