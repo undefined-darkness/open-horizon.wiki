@@ -4,6 +4,7 @@ _Note: Completed tasks are removed._
 
 #6th demo - graphics
 
+- Engine animations
 - Correct sky sphere
 - Postprocess corrections
 - Engine effects
@@ -24,7 +25,6 @@ _Note: Completed tasks are removed._
 
 - Plane shader
 - Plane shadows
-- Engine animations
 - Weather
 - GUI map
 - Clouds corrections
