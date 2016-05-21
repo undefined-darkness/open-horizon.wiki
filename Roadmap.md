@@ -5,10 +5,7 @@ _Note: Completed tasks are removed._
 #6th demo - graphics
 
 - Correct sky sphere
-- Postprocess corrections
-- Engine effects
 - Configure controls menu
-- Correct material assignment
 
 #7th demo - gameplay
 
@@ -23,6 +20,9 @@ _Note: Completed tasks are removed._
 
 #8th demo - graphics
 
+- Postprocess corrections
+- Engine effects
+- Correct material assignment
 - Plane shader
 - Plane shadows
 - Weather
