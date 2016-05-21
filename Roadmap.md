@@ -5,7 +5,6 @@ _Note: Completed tasks are removed._
 #6th demo - graphics
 
 - Correct sky sphere
-- Configure controls menu
 
 #7th demo - gameplay
 
@@ -17,6 +16,7 @@ _Note: Completed tasks are removed._
 - NPC planes
 - Cockpit avionics
 - Level editor
+- Configure controls menu
 
 #8th demo - graphics
 
