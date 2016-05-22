@@ -6,6 +6,7 @@ _Note: Completed tasks are removed._
 
 - Correct sky sphere
 - Decal mods
+- Configure controls menu
 
 #7th demo - gameplay
 
@@ -17,7 +18,6 @@ _Note: Completed tasks are removed._
 - NPC planes
 - Cockpit avionics
 - Level editor
-- Configure controls menu
 
 #8th demo - graphics
 
