@@ -10,22 +10,32 @@ _Note: Completed tasks are removed._
 
 #7th demo - gameplay
 
-- Missions system
+- Mission system
+- Mission editor
 - Location special objects
 - Ground units
-- ADMM, EML
 - Bombs
 - NPC planes
-- Cockpit avionics
-- Level editor
+- ADMM, EML
 
 #8th demo - graphics
 
-- Postprocess corrections
-- Engine effects
 - Correct material assignment
 - Plane shader
 - Plane shadows
+- Plane lods
+- Engine effects
+- Postprocess corrections
+- Camera behavior
+
+#9th demo - gameplay
+
+- Level editor
+- Correct flight model
+- Take off and landing
+
+#10th demo - graphics
+
 - Weather
 - GUI map
 - Clouds corrections
@@ -33,20 +43,16 @@ _Note: Completed tasks are removed._
 - Air effects
 - Decals
 - Damaged planes
-- Plane lods
-- Ground smoke
+- Cockpit avionics
 - Characters
 - Character animations
-- Replays
 
-#9th demo - gameplay
+#11th demo - gameplay
 
-- Camera behavior
-- Correct flight model
 - Advanced AI
-- Take off and landing
 - Bombers
 - Helicopters
+- Replays
 
 #Final part
 
@@ -58,7 +64,6 @@ _Note: Completed tasks are removed._
 #Unscheduled(anytime)
 
 - Lazy dpl blocks reading
-- Installer
 - Animations timing fix
 - PS3 resources research(ACAH, Infinity)
 - AC6 resources research
