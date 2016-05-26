@@ -4,7 +4,6 @@ _Note: Completed tasks are removed._
 
 #6th demo - graphics
 
-- Decal mods
 - Configure controls menu
 - Postprocess corrections
 
