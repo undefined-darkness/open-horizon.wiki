@@ -4,7 +4,6 @@ _Note: Completed tasks are removed._
 
 #6th demo - graphics
 
-- Correct sky sphere
 - Decal mods
 - Configure controls menu
 
