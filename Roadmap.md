@@ -2,11 +2,6 @@
 
 _Note: Completed tasks are removed._
 
-#6th demo - graphics
-
-- Configure controls menu
-- Postprocess corrections
-
 #7th demo - gameplay
 
 - Mission system
@@ -24,6 +19,7 @@ _Note: Completed tasks are removed._
 - Plane shadows
 - Plane lods
 - Engine effects
+- Postprocess corrections
 - Camera behavior
 
 #9th demo - gameplay
