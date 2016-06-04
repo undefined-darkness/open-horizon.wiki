@@ -4,12 +4,12 @@ Zip file must contain file info.xml
 
 Example:
 
-`<!--Open Horizon example decal-->
+    <!--Open Horizon example decal-->
 
-<decal plane="f22a" base="0">
-    <image file="open_horizon.tga"/>
-    <color2 r="98" g="222" b="253"/>
-</decal>`
+    <decal plane="f22a" base="0">
+        <image file="open_horizon.tga"/>
+        <color2 r="98" g="222" b="253"/>
+    </decal>
 
 root node _decal_
     attribute _plane_: plane id, same as file names in uvmaps.zip
