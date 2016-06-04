@@ -9,3 +9,5 @@ Welcome to the open-horizon wiki!
 [Resources research progress](https://github.com/undefined-darkness/open-horizon/wiki/Resources-research-progress)
 
 [Build instructions](https://github.com/undefined-darkness/open-horizon/wiki/Build-instructions)
+
+[How to create custom decals](https://github.com/undefined-darkness/open-horizon/wiki/How-to-create-custom-decals)
