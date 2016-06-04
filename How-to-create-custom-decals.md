@@ -1,4 +1,4 @@
-Open Horizon loads decals as zip files from the folder decals/
+Open Horizon loads decals as zip files from the folder `decals/`
 
 Zip file must contain file `info.xml`
 
