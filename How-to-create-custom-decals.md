@@ -1,6 +1,6 @@
 Open Horizon loads decals as zip files from the folder decals/
 
-Zip file must contain file info.xml
+Zip file must contain file `info.xml`
 
 Example:
 
@@ -21,4 +21,4 @@ node `image`, optional. Drawn on top of the base decal
 nodes `color0` - `color5`, optional. Override base decal colors
     attributes `r`, `g`, `b`: color in range 0-255. May be out of range to achieve stronger colors 
 
-UVMaps reference: uvmaps.zip
+UVMaps reference: [uvmaps.zip](http://rgho.st/download/6dWZ6XBMF/1f26b90aa39d8d2775bb31bfd787179ec292ac34/uvmaps.zip)
