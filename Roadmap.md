@@ -8,9 +8,9 @@ _Note: Completed tasks are removed._
 - Mission editor
 - Location special objects
 - Ground units
+- Air units
 - Bombs
-- NPC planes
-- ADMM, EML
+- Convertor for AC4-6 locations
 
 #8th demo - graphics
 
@@ -24,7 +24,8 @@ _Note: Completed tasks are removed._
 
 #9th demo - gameplay
 
-- Level editor
+- ADMM, EML
+- Bombers
 - Correct flight model
 - Take off and landing
 
@@ -44,7 +45,6 @@ _Note: Completed tasks are removed._
 #11th demo - gameplay
 
 - Advanced AI
-- Bombers
 - Helicopters
 - Replays
 
