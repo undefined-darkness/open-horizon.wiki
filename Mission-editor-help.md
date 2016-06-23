@@ -54,4 +54,6 @@ Change height: alt+mouseY
 
 Lua [reference manual](https://www.lua.org/manual/5.2/)
 
+Included modules: [string](https://www.lua.org/manual/5.2/manual.html#6.4), [math](https://www.lua.org/manual/5.2/manual.html#6.6)
+
 ### Info
