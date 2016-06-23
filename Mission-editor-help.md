@@ -16,7 +16,7 @@ Move camera: mouseRight
 
 Rotate camera: mouseRight + shift
 
-Change height: mouseRight + alt
+Change camera height: mouseRight + alt
 
 ## Modes widget
 
@@ -46,8 +46,12 @@ Add path point: mouseLeft with path selected
 
 Remove last point: del
 
+Change height: alt+mouseY
+
 ### Zone
 
 ### Script
+
+Lua [reference manual](https://www.lua.org/manual/5.2/)
 
 ### Info
