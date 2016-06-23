@@ -14,7 +14,7 @@ Select all: ctrl+a
 
 Move camera: mouseRight
 
-Change pitch/yaw: mouseRight + shift
+Rotate camera: mouseRight + shift
 
 Change height: mouseRight + alt
 
@@ -24,13 +24,27 @@ Change height: mouseRight + alt
 
 Add object: mouseLeft
 
-Change height: alt+mouseY
+Rotate: shift+mouseY
 
-Change yaw: shift+mouseY
+Change height: alt+mouseY
 
 ### Edit
 
+Move objects: mouseLeft
+
+Rotate objects: shift+mouseY
+
+Change objects height: alt+mouseY
+
+Remove objects: del
+
 ### Path
+
+New path: mouseLeft without selection
+
+Add path point: mouseLeft with path selected
+
+Remove last point: del
 
 ### Zone
 
