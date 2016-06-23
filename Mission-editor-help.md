@@ -1,4 +1,4 @@
-Change mode: ctrl+(1-5)
+Change mode: ctrl+(1-6)
 
 ## Selection widget
 
@@ -20,7 +20,7 @@ Change camera height: mouseRight + alt
 
 ## Modes widget
 
-### Add
+### Add(1)
 
 Add object: mouseLeft
 
@@ -28,7 +28,7 @@ Rotate: shift+mouseY
 
 Change height: alt+mouseY
 
-### Edit
+### Edit(2)
 
 Move objects: mouseLeft
 
@@ -38,7 +38,7 @@ Change objects height: alt+mouseY
 
 Remove objects: del
 
-### Path
+### Path(3)
 
 New path: mouseLeft without selection
 
@@ -48,12 +48,12 @@ Remove last point: del
 
 Change height: alt+mouseY
 
-### Zone
+### Zone(4)
 
-### Script
+### Script(5)
 
 Lua [reference manual](https://www.lua.org/manual/5.2/)
 
 Included modules: [string](https://www.lua.org/manual/5.2/manual.html#6.4), [math](https://www.lua.org/manual/5.2/manual.html#6.6)
 
-### Info
+### Info(6)
