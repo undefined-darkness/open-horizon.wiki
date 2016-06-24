@@ -50,6 +50,10 @@ Change height: alt+mouseY
 
 ### Zone
 
+Add zone: mouseLeft
+
+Adjust radius: alt+mouseY
+
 ### Script
 
 Lua [reference manual](https://www.lua.org/manual/5.2/)
