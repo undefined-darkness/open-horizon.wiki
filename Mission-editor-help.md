@@ -69,6 +69,8 @@ Functions:
     set_follow(id, target_id)
     set_align(id, align)
 
+    get_height(id)
+
     destroy(id)
 
     setup_radio(id, name, align)
