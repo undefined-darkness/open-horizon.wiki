@@ -60,4 +60,23 @@ Lua [reference manual](https://www.lua.org/manual/5.2/)
 
 Included modules: [string](https://www.lua.org/manual/5.2/manual.html#6.4), [math](https://www.lua.org/manual/5.2/manual.html#6.6)
 
+Functions:
+
+    add_timer(time, function)
+
+    set_active(id, bool)
+    set_path(id, path_id)
+    set_follow(id, target_id)
+    set_align(id, align)
+
+    destroy(id)
+
+    set_radio(id, name, align)
+    add_radio(id, message, time, priority)
+
+    set_hud_visible(bool)
+
+    mission_clear()
+    mission_fail()
+
 ### Info
