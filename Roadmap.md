@@ -5,8 +5,6 @@ _Note: Completed tasks are removed._
 #7th demo - gameplay
 
 - Mission system
-- Mission editor
-- Location special objects
 - Ground units
 - Air units
 - Bombs
