@@ -13,9 +13,11 @@
 - xorg-dev
 - build-essential
 - libopenal-dev
+- lua5.1
+- lua5.1-dev
 
 on debian-based:
 
-    sudo apt-get update && sudo apt-get install freeglut3-dev xorg-dev build-essential libopenal-dev cmake git
+    sudo apt-get update && sudo apt-get install freeglut3-dev xorg-dev build-essential libopenal-dev lua5.1 lua5.1-dev cmake git
     git clone --recursive https://github.com/undefined-darkness/open-horizon/
     mkdir open-horizon-cmake && cd open-horizon-cmake && cmake ../open-horizon && make open_horizon
