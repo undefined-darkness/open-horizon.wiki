@@ -8,7 +8,7 @@
 
 #Linux requirements:
 
-- cmake 2.8.9
+- cmake
 - freeglut3-dev
 - xorg-dev
 - build-essential
