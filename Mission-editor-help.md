@@ -62,7 +62,7 @@ Included modules: [string](https://www.lua.org/manual/5.2/manual.html#6.4), [mat
 
 Functions:
 
-    add_timer(id, time, function)
+    start_timer(id, time, function)
     setup_timer(id, name)
     stop_timer(id)
 
