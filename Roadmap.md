@@ -4,7 +4,6 @@ _Note: Completed tasks are removed._
 
 #7th demo - gameplay
 
-- Mission system
 - Ground units
 - Air units
 - Bombs
