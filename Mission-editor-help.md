@@ -69,6 +69,7 @@ Functions:
     set_active(id, bool)
     set_path(id, path_id)
     set_follow(id, target_id)
+    set_target(id, target_id)
     set_align(id, align)
 
     get_height(id)
