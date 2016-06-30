@@ -76,7 +76,7 @@ Functions:
 
     destroy(id)
 
-    setup_radio(id, name, align)
+    setup_radio(id, name, color)
     add_radio(id, message, time, priority)
 
     set_hud_visible(bool)
