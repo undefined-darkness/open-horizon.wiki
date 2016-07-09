@@ -71,6 +71,7 @@ Functions:
     set_follow(id, target_id)
     set_target(id, target_id)
     set_align(id, align)
+    set_speed_limit(id, max_speed)
 
     get_height(id)
 
