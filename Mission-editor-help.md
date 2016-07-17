@@ -86,6 +86,7 @@ Functions:
     set_hud_visible(bool)
 
     mission_clear()
+    mission_update()
     mission_fail()
 
 ### Info
