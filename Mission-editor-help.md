@@ -70,7 +70,8 @@ Functions:
     set_path(id, path_id)
     set_follow(id, target_id)
     set_target(id, target_id)
-    set_align(id, align)
+    set_target_search(id, mode) --all, player, none
+    set_align(id, align) --target, enemy, ally, neutral
     set_speed(id, speed)
     set_speed_limit(id, max_speed)
 
