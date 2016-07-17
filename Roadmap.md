@@ -4,8 +4,6 @@ _Note: Completed tasks are removed._
 
 #7th demo - gameplay
 
-- Ground units
-- Air units
 - Bombs
 - Convertor for AC4-6 locations
 
