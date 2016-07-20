@@ -5,7 +5,6 @@ _Note: Completed tasks are removed._
 #7th demo - gameplay
 
 - Bombs
-- Convertor for AC4-6 locations
 
 #8th demo - graphics
 
@@ -15,7 +14,8 @@ _Note: Completed tasks are removed._
 - Plane lods
 - Engine effects
 - Postprocess corrections
-- Camera behavior
+- Camera behaviour
+- Convertor for AC4-6 locations
 
 #9th demo - gameplay
 
@@ -52,7 +52,6 @@ _Note: Completed tasks are removed._
 
 #Unscheduled(anytime)
 
-- Lazy dpl blocks reading
 - Animations timing fix
 - PS3 resources research(ACAH, Infinity)
 - AC6 resources research
