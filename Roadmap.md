@@ -4,8 +4,6 @@ _Note: Completed tasks are removed._
 
 #7th demo - gameplay
 
-- Bombs
-
 #8th demo - graphics
 
 - Correct material assignment
