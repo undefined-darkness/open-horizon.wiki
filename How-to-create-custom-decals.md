@@ -8,6 +8,7 @@ Example:
 
     <decal plane="f22a" base="0">
         <image file="open_horizon.tga"/>
+        <specular file="open_horizon_spec.tga"/>
         <color2 r="98" g="222" b="253"/>
     </decal>
 
@@ -20,6 +21,10 @@ root node `decal`
 node `image`, optional. Drawn on top of the base decal
 
 * attribute `file`: filename of the texture inside zip, must be in tga format
+
+node `specular`, optional. Drawn on top of the specular map
+
+* attribute `file`
 
 nodes `color0` - `color5`, optional. Override base decal colors
 
