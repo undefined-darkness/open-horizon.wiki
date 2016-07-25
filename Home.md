@@ -6,6 +6,7 @@ Welcome to the open-horizon wiki!
 
 [Downloads](http://zxstudio.org/blog/open-horizon-downloads/)
 
+[Mission editor help](https://github.com/undefined-darkness/open-horizon/wiki/Mission-editor-help)
 [Resources research progress](https://github.com/undefined-darkness/open-horizon/wiki/Resources-research-progress)
 
 [Build instructions](https://github.com/undefined-darkness/open-horizon/wiki/Build-instructions)
