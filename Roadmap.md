@@ -2,8 +2,6 @@
 
 _Note: Completed tasks are removed._
 
-#7th demo - gameplay
-
 #8th demo - graphics
 
 - Correct material assignment
