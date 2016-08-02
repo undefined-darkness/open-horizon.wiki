@@ -6,7 +6,7 @@ Example:
 
     <!--Open Horizon example decal-->
 
-    <decal plane="f22a" base="0">
+    <decal plane="f22a" base="0" name="Example">
         <image file="open_horizon.tga"/>
         <specular file="open_horizon_spec.tga"/>
         <color2 r="98" g="222" b="253"/>
