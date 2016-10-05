@@ -48,7 +48,8 @@ _Note: Completed tasks are removed._
 
 #Unscheduled(anytime)
 
-- Animations timing fix
+- Animations fix
+- Loading remained ACAH locations
 - PS3 resources research(ACAH, Infinity)
 - AC6 resources research
 - AC4 resources research
