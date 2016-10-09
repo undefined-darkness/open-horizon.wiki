@@ -2,6 +2,10 @@
 
 _Note: Completed tasks are removed._
 
+#7.5 demo
+
+- Convertor for AC4-6 locations
+
 #8th demo - graphics
 
 - Correct material assignment
@@ -10,8 +14,7 @@ _Note: Completed tasks are removed._
 - Plane lods
 - Engine effects
 - Postprocess corrections
-- Camera behaviour
-- Convertor for AC4-6 locations
+- Camera behavior
 
 #9th demo - gameplay
 
