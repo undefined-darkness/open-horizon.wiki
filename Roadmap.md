@@ -2,7 +2,7 @@
 
 _Note: Completed tasks are removed._
 
-#7.5 demo
+#7.5th demo
 
 - Convertor for AC4-6 locations
 
