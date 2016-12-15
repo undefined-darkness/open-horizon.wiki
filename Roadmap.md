@@ -4,6 +4,7 @@ _Note: Completed tasks are removed._
 
 #7.5th demo
 
+- Campaign mode
 - Convertor for AC4-6 locations
 
 #8th demo - graphics
