@@ -23,4 +23,5 @@ on debian-based:
     mkdir open-horizon-cmake && cd open-horizon-cmake && cmake ../open-horizon && make open_horizon
 
 locations convert:
+
     mkdir convert-locations-cmake && cd convert-locations-cmake && cmake ../open-horizon/convert_locations && make convert_locations
