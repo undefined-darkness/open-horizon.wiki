@@ -2,30 +2,15 @@
 
 _Note: Completed tasks are removed._
 
-#7.5th demo
-
 - Campaign mode
 - Convertor for AC4-6 locations
-
-#8th demo - graphics
-
 - Correct material assignment
 - Plane shader
-- Plane shadows
 - Plane lods
-- Engine effects
-- Postprocess corrections
-- Camera behavior
-
-#9th demo - gameplay
-
 - ADMM, EML
 - Bombers
 - Correct flight model
 - Take off and landing
-
-#10th demo - graphics
-
 - Weather
 - GUI map
 - Clouds corrections
@@ -36,9 +21,6 @@ _Note: Completed tasks are removed._
 - Cockpit avionics
 - Characters
 - Character animations
-
-#11th demo - gameplay
-
 - Advanced AI
 - Helicopters
 - Replays
@@ -58,4 +40,3 @@ _Note: Completed tasks are removed._
 - AC6 resources research
 - AC4 resources research
 - AC5 resources research
-- DX11
