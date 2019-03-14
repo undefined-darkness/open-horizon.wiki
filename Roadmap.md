@@ -1,4 +1,4 @@
-##PROJECT ROADMAP
+## PROJECT ROADMAP
 
 _Note: Completed tasks are removed._
 
@@ -25,14 +25,14 @@ _Note: Completed tasks are removed._
 - Helicopters
 - Replays
 
-#Final part
+### Final part
 
 - Graphics tune to look alike/better
 - Optimisation
 - Refactoring
 - Python bindings
 
-#Unscheduled(anytime)
+### Unscheduled(anytime)
 
 - Animations fix
 - Loading remained ACAH locations
