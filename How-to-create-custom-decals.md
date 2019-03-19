@@ -30,4 +30,4 @@ nodes `color0` - `color5`, optional. Override base decal colors
 
 * attributes `r`, `g`, `b`: color in range 0-255.
 
-UVMaps reference: [uvmaps.zip](http://rgho.st/download/6dWZ6XBMF/1f26b90aa39d8d2775bb31bfd787179ec292ac34/uvmaps.zip)
+UVMaps reference: [uvmaps.zip](https://files.catbox.moe/fsa87p.zip)
